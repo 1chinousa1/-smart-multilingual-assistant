@@ -124,3 +124,4 @@ cp .env.example .env
 ## License
 
 MIT
+# -smart-multilingual-assistant
